@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tonguso/Aperio/releases/download/v3.1.0/aperio-3.1.0.zip"><strong>Download ZIP (v3.1.0)</strong></a>
+  <a href="https://github.com/Tonguso/Aperio/releases/download/v3.1.1/aperio-3.1.1.zip"><strong>Download ZIP (v3.1.1)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Tonguso/Aperio/releases/download/v3.1.0/aperio-3.1.0.crx">Download Signed CRX</a>
+  <a href="https://github.com/Tonguso/Aperio/releases/download/v3.1.1/aperio-3.1.1.crx">Download Signed CRX</a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/Tonguso/Aperio/releases/latest">Release Notes</a>
 </p>
@@ -100,22 +100,22 @@ Unlike extensions that rely on huge, stale per-domain CSS tables, Aperio targets
 
 ## Download & Installation
 
-Use **`aperio-3.1.0.zip`** for desktop unpacked installation, or **`aperio-3.1.0.crx`** for browsers that accept signed local CRX packages.
+Use **`aperio-3.1.1.zip`** for desktop unpacked installation, or **`aperio-3.1.1.crx`** for browsers that accept signed local CRX packages.
 
 > **Note:** GitHub's automatic *"Source code (zip/tar.gz)"* archives contain this documentation only. Always download the built packages from the [latest release](https://github.com/Tonguso/Aperio/releases/latest).
 
 ### Desktop — Install from ZIP (Chrome / Edge / Brave)
 
-1. Download [`aperio-3.1.0.zip`](https://github.com/Tonguso/Aperio/releases/download/v3.1.0/aperio-3.1.0.zip) and extract it to a permanent folder on your machine.
+1. Download [`aperio-3.1.1.zip`](https://github.com/Tonguso/Aperio/releases/download/v3.1.1/aperio-3.1.1.zip) and extract it to a permanent folder on your machine.
 2. Open `edge://extensions` (Edge) or `chrome://extensions` (Chrome / Brave).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the extracted folder containing `manifest.json`.
 
 ### Desktop or Mobile — Install from CRX (Edge / Quetta / Chromium)
 
-1. Download [`aperio-3.1.0.crx`](https://github.com/Tonguso/Aperio/releases/download/v3.1.0/aperio-3.1.0.crx).
+1. Download [`aperio-3.1.1.crx`](https://github.com/Tonguso/Aperio/releases/download/v3.1.1/aperio-3.1.1.crx).
 2. On desktop browsers that permit local CRX installation, drag the `.crx` file onto the extensions page and confirm. (If your browser blocks local CRX files, use the ZIP method above.)
-3. On mobile browsers with extension support (such as **Quetta**), import `aperio-3.1.0.crx` or `aperio-3.1.0.zip` directly from the browser's Extensions menu.
+3. On mobile browsers with extension support (such as **Quetta**), import `aperio-3.1.1.crx` or `aperio-3.1.1.zip` directly from the browser's Extensions menu.
 
 ---
 
